@@ -180,6 +180,8 @@ Custom Discord automation
 </div>
 
 <!--START_SECTION:activity-->
+1. 🚀 Published release [Raja Run 0.3.8 Android playtest](https://github.com/oggynjack/raja-run-android-releases/releases/tag/v0.3.8) in [oggynjack/raja-run-android-releases](https://github.com/oggynjack/raja-run-android-releases)
+2. 🚀 Published release [Raja Run 0.3.7 Android playtest](https://github.com/oggynjack/raja-run-android-releases/releases/tag/v0.3.7) in [oggynjack/raja-run-android-releases](https://github.com/oggynjack/raja-run-android-releases)
 <!--END_SECTION:activity-->
 
 
